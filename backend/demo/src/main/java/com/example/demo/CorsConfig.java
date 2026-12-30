@@ -17,7 +17,7 @@ public class CorsConfig {
             public void addCorsMappings(CorsRegistry registry) {
 
                 registry.addMapping("/api/**")
-                        .allowedOrigins("https://axiomsnipe.website/","https://frontend-f45v.onrender.com/")
+                        .allowedOrigins("https://axiomsnipe.website/","https://hell-vpye.onrender.com/")
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*");
             }
